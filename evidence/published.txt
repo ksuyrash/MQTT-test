@@ -1,0 +1,5 @@
+Published: {'measured_at': '2026-12-11 08:33:26', 'value': 46}
+Published: {'measured_at': '2026-12-11 08:35:26', 'value': 0}
+Published: {'measured_at': '2026-12-11 08:37:26', 'value': 77}
+Published: {'measured_at': '2026-12-11 08:39:26', 'value': 66}
+Published: {'measured_at': '2026-12-11 08:41:26', 'value': 78}

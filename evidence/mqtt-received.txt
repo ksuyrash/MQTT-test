@@ -1,0 +1,2 @@
+classroom/ksenija_rasale/random {"measured_at": "2026-12-11 08:37:26", "value": 77}
+classroom/ksenija_rasale/random {"measured_at": "2026-12-11 08:39:26", "value": 66}

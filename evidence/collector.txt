@@ -1,0 +1,8 @@
+collector-1  | Subscribed to classroom/ksenija_rasale/random
+collector-1  | Stored: 2026-12-11 08:29:26 51
+collector-1  | Stored: 2026-12-11 08:31:26 44
+collector-1  | Stored: 2026-12-11 08:33:26 46
+collector-1  | Stored: 2026-12-11 08:35:26 0
+collector-1  | Stored: 2026-12-11 08:37:26 77
+collector-1  | Stored: 2026-12-11 08:39:26 66
+collector-1  | Stored: 2026-12-11 08:41:26 78
