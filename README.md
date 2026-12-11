@@ -1,3 +1,6 @@
+# MQTT-test
+
+
 
 # Classroom IoT data collection
 
@@ -136,4 +139,3 @@ The first interval is NULL. Subsequent readings should be about 120 seconds apar
 - Empty measurements table: check publisher.log for Published: and the collector log for Stored:. Check that the topic and broker address match.
 
 - Workbench login: the SSH username is the Ubuntu account. The MySQL username is collector, and its password is the generated DB_PASSWORD in .env.
-
